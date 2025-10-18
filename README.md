@@ -23,7 +23,7 @@ A simple **React Todo App** built with **React hooks** (`useState`) featuring:
 
 ## 📸 Screenshots
 
-![Todo App Screenshot](screenshots/todo-app.png)
+![Todo App Screenshot](src/assets/Screenshot2.png)
 
 ---
 
